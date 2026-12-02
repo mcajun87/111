@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sync-111
+  group: sync-AOSP OpenAlive
   cancel-in-progress: false
 
 jobs:
