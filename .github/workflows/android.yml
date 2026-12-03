@@ -48,6 +48,7 @@ jobs:
       - name: Compile and verify
         env:
           OPENALIVE_STORE_PASSWORD: ${{ secrets.OPENALIVE_STORE_PASSWORD }}
+          OPENALIVE_KEY_ALIAS: ${{ secrets.OPENALIVE_KEY_ALIAS || 'development' }}
         run: python3 tools/build_release.py
       - name: Upload build
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
