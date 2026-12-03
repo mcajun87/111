@@ -57,7 +57,7 @@ jobs:
           PY
       - name: Compile and verify
         env:
-          OPENALIVE_STORE_PASSWORD: ${{ secrets.OPENALIVE_STORE_PASSWORD }}
+          OPENALIVE_STORE_PASSWORD: ${{ secrets.OPENALIVE_STORE_PASSWORD || 'android' }}
           OPENALIVE_KEY_ALIAS: ${{ secrets.OPENALIVE_KEY_ALIAS || 'development' }}
         run: python3 tools/build_release.py
       - name: Upload build
